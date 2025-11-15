@@ -1,0 +1,19 @@
+/* 1. Google Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* 2. Global Reset */
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f7f9fc; /* Light BG for auth pages */
+}
+
+/* 3. Bootstrap Modal ko App ke upar rakhne ke liye */
+.modal-backdrop {
+  z-index: 1050 !important;
+}
+.modal {
+  z-index: 1051 !important;
+}
